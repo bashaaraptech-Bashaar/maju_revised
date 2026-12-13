@@ -11,7 +11,7 @@ const teacherOnly = helpers.onlyFor("teacher");
 
 // Simple teacher login credentials.
 const TEACHER_EMAIL = "teacher@maju.edu.pk";
-const TEACHER_PASSWORD = "maju12345";
+const TEACHER_PASSWORD = "teacher123";
 
 // Teacher login page.
 router.get("/teacher-login", function (req, res) {
